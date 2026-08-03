@@ -1,0 +1,100 @@
+.about {
+    position: relative;
+    overflow: hidden
+}
+
+.about>.eyebrow,
+.about-grid {
+    position: relative;
+    z-index: 1
+}
+
+.tool-collage {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: .34;
+    pointer-events: none
+}
+
+.tool-collage img {
+    position: absolute;
+    width: clamp(42px, 6vw, 92px);
+    height: clamp(42px, 6vw, 92px);
+    object-fit: contain;
+    filter: drop-shadow(0 12px 10px rgba(29, 48, 0, .16));
+    mix-blend-mode: multiply
+}
+
+.tool-collage img:nth-child(1) {
+    top: 12%;
+    left: 5%;
+    transform: rotate(-19deg)
+}
+
+.tool-collage img:nth-child(2) {
+    top: 7%;
+    left: 39%;
+    transform: rotate(12deg);
+    width: clamp(50px, 7vw, 108px)
+}
+
+.tool-collage img:nth-child(3) {
+    top: 19%;
+    right: 10%;
+    transform: rotate(-8deg)
+}
+
+.tool-collage img:nth-child(4) {
+    top: 47%;
+    left: 8%;
+    transform: rotate(17deg)
+}
+
+.tool-collage img:nth-child(5) {
+    bottom: 8%;
+    left: 29%;
+    transform: rotate(-15deg);
+    width: clamp(54px, 8vw, 118px)
+}
+
+.tool-collage img:nth-child(6) {
+    bottom: 12%;
+    right: 7%;
+    transform: rotate(11deg);
+    width: clamp(56px, 8vw, 124px)
+}
+
+.tool-collage img:nth-child(7) {
+    top: 42%;
+    right: 3%;
+    transform: rotate(-16deg)
+}
+
+.tool-collage img:nth-child(8) {
+    bottom: 4%;
+    right: 35%;
+    transform: rotate(18deg)
+}
+
+.tool-collage img:nth-child(9) {
+    top: 29%;
+    left: 52%;
+    transform: rotate(-10deg)
+}
+
+.skills span {
+    background: rgba(213, 255, 63, .45)
+}
+
+@media(max-width:700px) {
+    .tool-collage {
+        opacity: .23
+    }
+
+    .tool-collage img:nth-child(2),
+    .tool-collage img:nth-child(7),
+    .tool-collage img:nth-child(9) {
+        display: none
+    }
+}
