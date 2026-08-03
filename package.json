@@ -1,0 +1,12 @@
+{
+  "name": "charles-tadeo-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "devDependencies": {
+    "nuxt": "^3.17.0"
+  }
+}
